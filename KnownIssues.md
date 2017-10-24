@@ -18,6 +18,18 @@ For example, you need to restart to change the chance of mutation versus a sprea
 
 TODO: Add a hint to the comment at least.
 
+# Seeds
+
+## AgriCraft-specific seeds versus vanilla "seeds"
+
+Currently, each plant has a list of items that it considers to be seeds for itself. And AgriCraft uses the first item on that list for creating new seeds when it needs to drop one. For the vanilla plants, since carrots/potatoes/mushrooms/etc are their own seeds, that means that's what'll get dropped with the NBT tags added for the stats. It also means you can eat your 10/10/10 seed by accident. It doesn't break the mod, but it is a usability hurdle.
+
+TODO: Add the agri_seed to the JSON lists, or change how the code creates new seeds.
+
+## Stacking
+
+The Seed Analyzer doesn't add the NBT tag for the associated plant, but seeds dropped by plants do have that tag. This prevents otherwise identical seeds from stacking, and it won't be obvious why unless you make NBT tags visible. Before fixing this, need to check which approach makes more sense. On the one hand, the plant you get from an item determined by what the item itself is. On the other hand, it's possible for multiple JSONs to accidentally use the same item as a seed.
+
 # Sprinkler 
 
 ## Water droplets look weird
@@ -71,10 +83,6 @@ The IC2 Fertilizer doesn't work. Nor the Natura Bone Meal Bag. Nor the Roots Gro
 ## Mutations
 
 The cross-over engine hasn't been updated to allow plants to spawn on cross crops when the light is invalid, or other requirements are unmet. 
-
-## Seeds
-
-The Seed Analyzer doesn't add the NBT tag for the associated plant, but seeds dropped by plants do have that tag. This prevents otherwise identical seeds from stacking, and it won't be obvious why unless you make NBT tags visible. Before fixing this, need to check which approach makes more sense. On the one hand, the plant you get from an item determined by what the item itself is. On the other hand, it's possible for multiple JSONs to accidentally use the same item as a seed.
 
 ## Magnifying Glass
 
