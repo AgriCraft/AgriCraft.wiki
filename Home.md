@@ -1,1 +1,1 @@
-Welcome to the official AgriCraft wiki!
+The AgriCraft Wiki has been moved to [AgriDocs](http://agridocs.readthedocs.io)!
